@@ -1,0 +1,22 @@
+# Node modules
+**/node_modules/
+
+# Environment files
+.env
+
+# Data & logs
+services/**/data/
+*.log
+*.pid
+
+# Mac
+.DS_Store
+
+# VSCode
+.vscode/
+
+# npm
+package-lock.json
+
+# local editors
+*.swp
