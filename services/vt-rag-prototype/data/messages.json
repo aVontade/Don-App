@@ -1,0 +1,222 @@
+{
+  "msg_1766839199795": {
+    "message_id": "msg_1766839199795",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only.\n\nShort-term market movements are common. Focus on your long-term plan and goals.\n\nRelevant sources and excerpts:\n1. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors should focus on long-term goals.\n\nClient goal: retirement (target 2045-08-01)\n\nIf you have questions, please contact your advisor.",
+      "status": "flagged",
+      "flags": [
+        {
+          "type": "advisory_language",
+          "reason": "contains advisory terms"
+        }
+      ]
+    },
+    "delivery_channel": null,
+    "status": "approved",
+    "flags": [
+      {
+        "type": "advisory_language",
+        "reason": "contains advisory terms"
+      }
+    ],
+    "created_at": "2025-12-27T12:39:59.806Z",
+    "approved_by": "compliance_bot",
+    "approved_at": "2025-12-27T14:30:24.970Z",
+    "delivered": false,
+    "delivered_at": null
+  },
+  "msg_1766839199802": {
+    "message_id": "msg_1766839199802",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only. Short-term market movements are common. Focus on your long-term plan and goals. Relevant sources and excerpts: 1. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors often focus on long-term goals. Client goal: retirement (target 2045-08-01) If you have questions, please contact your advisor.",
+      "status": "auto_rewritten_ok",
+      "flags": []
+    },
+    "delivery_channel": null,
+    "status": "delivered",
+    "flags": [],
+    "created_at": "2025-12-27T12:39:59.813Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": true,
+    "delivered_at": "2025-12-27T12:39:59.819Z"
+  },
+  "msg_1766839408789": {
+    "message_id": "msg_1766839408789",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only.\n\nShort-term market movements are common. Focus on your long-term plan and goals.\n\nRelevant sources and excerpts:\n1. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors should focus on long-term goals.\n\n2. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors should focus on long-term goals.\n\nClient goal: retirement (target 2045-08-01)\n\nIf you have questions, please contact your advisor.",
+      "status": "flagged",
+      "flags": [
+        {
+          "type": "advisory_language",
+          "reason": "contains advisory terms"
+        }
+      ]
+    },
+    "delivery_channel": null,
+    "status": "pending_review",
+    "flags": [
+      {
+        "type": "advisory_language",
+        "reason": "contains advisory terms"
+      }
+    ],
+    "created_at": "2025-12-27T12:43:28.802Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": false,
+    "delivered_at": null
+  },
+  "msg_1766839408798": {
+    "message_id": "msg_1766839408798",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only. Short-term market movements are common. Focus on your long-term plan and goals. Relevant sources and excerpts: 1. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors often focus on long-term goals. 2. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors often focus on long-term goals. Client goal: retirement (target 2045-08-01) If you have questions, please contact your advisor.",
+      "status": "auto_rewritten_ok",
+      "flags": []
+    },
+    "delivery_channel": null,
+    "status": "delivered",
+    "flags": [],
+    "created_at": "2025-12-27T12:43:28.804Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": true,
+    "delivered_at": "2025-12-27T12:43:28.818Z"
+  },
+  "msg_1766839580793": {
+    "message_id": "msg_1766839580793",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only.\n\nShort-term market movements are common. Focus on your long-term plan and goals.\n\nRelevant sources and excerpts:\n1. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors should focus on long-term goals.\n\nClient goal: retirement (target 2045-08-01)\n\nIf you have questions, please contact your advisor.",
+      "status": "flagged",
+      "flags": [
+        {
+          "type": "advisory_language",
+          "reason": "contains advisory terms"
+        }
+      ]
+    },
+    "delivery_channel": null,
+    "status": "pending_review",
+    "flags": [
+      {
+        "type": "advisory_language",
+        "reason": "contains advisory terms"
+      }
+    ],
+    "created_at": "2025-12-27T12:46:20.806Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": false,
+    "delivered_at": null
+  },
+  "msg_1766839580801": {
+    "message_id": "msg_1766839580801",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only. Short-term market movements are common. Focus on your long-term plan and goals. Relevant sources and excerpts: 1. (kb_fc7c51dd-ce5d-4d62-8010-91dc63f27660) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors often focus on long-term goals. Client goal: retirement (target 2045-08-01) If you have questions, please contact your advisor.",
+      "status": "auto_rewritten_ok",
+      "flags": []
+    },
+    "delivery_channel": null,
+    "status": "delivered",
+    "flags": [],
+    "created_at": "2025-12-27T12:46:20.809Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": true,
+    "delivered_at": "2025-12-27T12:46:20.810Z"
+  },
+  "msg_1766839957757": {
+    "message_id": "msg_1766839957757",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only.\n\nShort-term market movements are common. Focus on your long-term plan and goals.\n\nRelevant sources and excerpts:\n1. (kb_8dad15f6-f2ef-4343-8360-d87074786d17) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors should focus on long-term goals.\n\nClient goal: retirement (target 2045-08-01)\n\nIf you have questions, please contact your advisor.",
+      "status": "flagged",
+      "flags": [
+        {
+          "type": "advisory_language",
+          "reason": "contains advisory terms"
+        }
+      ]
+    },
+    "delivery_channel": null,
+    "status": "pending_review",
+    "flags": [
+      {
+        "type": "advisory_language",
+        "reason": "contains advisory terms"
+      }
+    ],
+    "created_at": "2025-12-27T12:52:37.775Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": false,
+    "delivered_at": null
+  },
+  "msg_1766839957769": {
+    "message_id": "msg_1766839957769",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only. Short-term market movements are common. Focus on your long-term plan and goals. Relevant sources and excerpts: 1. (kb_8dad15f6-f2ef-4343-8360-d87074786d17) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors often focus on long-term goals. Client goal: retirement (target 2045-08-01) If you have questions, please contact your advisor.",
+      "status": "auto_rewritten_ok",
+      "flags": []
+    },
+    "delivery_channel": null,
+    "status": "delivered",
+    "flags": [],
+    "created_at": "2025-12-27T12:52:37.780Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": true,
+    "delivered_at": "2025-12-27T12:52:37.780Z"
+  },
+  "msg_1766845824917": {
+    "message_id": "msg_1766845824917",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only.\n\nShort-term market movements are common. Focus on your long-term plan and goals.\n\nRelevant sources and excerpts:\n1. (kb_f7612729-1c05-47ce-a6a5-4c66da49b6ad) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors should focus on long-term goals.\n\nClient goal: retirement (target 2045-08-01)\n\nIf you have questions, please contact your advisor.",
+      "status": "flagged",
+      "flags": [
+        {
+          "type": "advisory_language",
+          "reason": "contains advisory terms"
+        }
+      ]
+    },
+    "delivery_channel": null,
+    "status": "pending_review",
+    "flags": [
+      {
+        "type": "advisory_language",
+        "reason": "contains advisory terms"
+      }
+    ],
+    "created_at": "2025-12-27T14:30:24.941Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": false,
+    "delivered_at": null
+  },
+  "msg_1766845824931": {
+    "message_id": "msg_1766845824931",
+    "client_hash": "sha256:abc123",
+    "draft": {
+      "text": "This explanation is provided by the Volatility Translator AI and is for educational context only. Short-term market movements are common. Focus on your long-term plan and goals. Relevant sources and excerpts: 1. (kb_f7612729-1c05-47ce-a6a5-4c66da49b6ad) During market downturns, short-term volatility is often driven by liquidity and sentiment rather than changes in long-term fundamentals. Investors often focus on long-term goals. Client goal: retirement (target 2045-08-01) If you have questions, please contact your advisor.",
+      "status": "auto_rewritten_ok",
+      "flags": []
+    },
+    "delivery_channel": null,
+    "status": "delivered",
+    "flags": [],
+    "created_at": "2025-12-27T14:30:24.950Z",
+    "approved_by": null,
+    "approved_at": null,
+    "delivered": true,
+    "delivered_at": "2025-12-27T14:30:24.952Z"
+  }
+}

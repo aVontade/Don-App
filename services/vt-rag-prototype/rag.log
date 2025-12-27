@@ -1,0 +1,20 @@
+
+> vt-rag-prototype@0.1.0 start
+> node index.js
+
+(node:37419) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+vt-rag-prototype listening on 5030
+FetchError: request to http://localhost:4020/mock/kb failed, reason: 
+    at ClientRequest.<anonymous> (/Users/ali/Documents/A_Don Project/Don App/services/vt-rag-prototype/node_modules/node-fetch/lib/index.js:1501:11)
+    at ClientRequest.emit (node:events:524:28)
+    at emitErrorEvent (node:_http_client:104:11)
+    at Socket.socketErrorListener (node:_http_client:518:5)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  type: 'system',
+  errno: 'ECONNREFUSED',
+  code: 'ECONNREFUSED'
+}

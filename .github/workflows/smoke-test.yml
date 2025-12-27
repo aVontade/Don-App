@@ -1,0 +1,60 @@
+name: CI — Smoke tests (Postgres)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: pass
+          POSTGRES_DB: vt_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U test -d vt_test"
+          --health-interval 10s --health-timeout 5s --health-retries 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install root deps
+        run: npm ci
+
+      - name: Install services deps
+        run: npm ci --prefix services/vt-mock-connectors && npm ci --prefix services/vt-rag-prototype
+
+      - name: Start mock connectors
+        run: npm --prefix services/vt-mock-connectors start & sleep 2
+
+      - name: Start vt-rag-prototype (Postgres mode)
+        env:
+          DATABASE_URL: postgresql://test:pass@localhost:5432/vt_test
+        run: npm --prefix services/vt-rag-prototype start & sleep 3
+
+      - name: Wait for services to be ready
+        run: npx wait-on http://localhost:4020/mock/kb http://localhost:5030/status --timeout 30000
+
+      - name: Run smoke test
+        env:
+          DATABASE_URL: postgresql://test:pass@localhost:5432/vt_test
+        run: npm --prefix services/vt-rag-prototype test
+
+      - name: Upload audit log (if present)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-log
+          path: services/vt-rag-prototype/data/audit.log

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VT Review Queue</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Volatility Translator — Review Queue</h1>
+    <p class="sub">Simple prototype UI for Compliance review (approve/reject/deliver)</p>
+  </header>
+
+  <main>
+    <section class="queue">
+      <button id="refresh">Refresh Queue</button>
+      <ul id="queueList"></ul>
+    </section>
+
+    <section class="detail">
+      <div id="empty">Select a message from the queue to view details</div>
+      <div id="message" class="hidden">
+        <h2>Message <span id="msgId"></span></h2>
+        <pre id="msgText"></pre>
+        <div class="meta">Status: <span id="msgStatus"></span> — Flags: <span id="msgFlags"></span></div>
+        <div class="actions">
+          <button id="approve">Approve</button>
+          <button id="reject">Reject</button>
+          <button id="deliver">Deliver</button>
+        </div>
+        <div id="actionResult" class="result"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
